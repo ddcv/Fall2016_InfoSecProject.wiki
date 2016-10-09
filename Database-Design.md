@@ -8,11 +8,41 @@ The persisten data of this application contain the data related to the Applicati
 
 # Relation Model
 
-Application(<u>id</u>, name)
+Application(<u>id</u>, name, description)
 
-Connection(<u>id</u>, time, date, content, sensitive, appid, ruleid)
+Connection(<u>id</u>, ctime, content, sensitive, appId, ruleId)
 
 Rule(<u>id</u>, ipaddr, ipowner, action)
 
 # SQL
 
+```sql
+CREATE TABLE Application (id INTEGER PRIMARY KEY AUTOINCREMENT,
+							name TEXT,
+							description TEXT)
+
+CREATE TABLE Rule (id INTEGER PRIMARY KEY AUTOINCREMENT,
+							ipaddr TEXT,
+							ipowner TEXT,
+							action BIT)
+
+CREATE TABLE Connection (id INTEGER PRIMARY KEY AUTOINCREMENT,
+							ctime DATETIME,
+							content TEXT,
+							sensitive BIT NOT NULL,
+							FOREIGN KEY (appId) REFERENCES Application(id),
+							FOREIGN KEY (ruleId) REFERENCES Rule(id)
+);
+```
+
+## In Rule table:
+
+Rule.action == 0: Deny
+
+Rule.action == 1: Accept
+
+## In Connection table:
+
+Connection.sensitive == 0: connection contains sensitive data
+
+Connection.sensitive == 1: connection doesn't contain sensitive data
