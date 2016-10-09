@@ -24,12 +24,12 @@ CREATE TABLE Application (id INTEGER PRIMARY KEY AUTOINCREMENT,
 CREATE TABLE Rule (id INTEGER PRIMARY KEY AUTOINCREMENT,
 							ipAddr TEXT,
 							ipOwner TEXT,
-							action BIT)
+							action INTEGER)
 
 CREATE TABLE Connection (id INTEGER PRIMARY KEY AUTOINCREMENT,
 							cTime DATETIME DEFAULT CURRENT_TIMESTAMP,
 							content TEXT,
-							sensitive BIT NOT NULL,
+							sensitive INTEGER NOT NULL,
 							FOREIGN KEY (appId) REFERENCES Application(id),
 							FOREIGN KEY (ruleId) REFERENCES Rule(id)
 );
