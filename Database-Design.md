@@ -10,7 +10,7 @@ The persisten data of this application contain the data related to the Applicati
 
 Application(<u>id</u>, name, description)
 
-Connection(<u>id</u>, ctime, content, sensitive, appId, ruleId)
+Connection(<u>id</u>, cTime, content, sensitive, appId, ruleId)
 
 Rule(<u>id</u>, ipaddr, ipowner, action)
 
@@ -27,7 +27,7 @@ CREATE TABLE Rule (id INTEGER PRIMARY KEY AUTOINCREMENT,
 							action BIT)
 
 CREATE TABLE Connection (id INTEGER PRIMARY KEY AUTOINCREMENT,
-							ctime DATETIME,
+							cTime DATETIME DEFAULT CURRENT_TIMESTAMP,
 							content TEXT,
 							sensitive BIT NOT NULL,
 							FOREIGN KEY (appId) REFERENCES Application(id),
