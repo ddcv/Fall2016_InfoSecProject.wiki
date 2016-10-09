@@ -12,7 +12,7 @@ Application(<u>id</u>, name, description)
 
 Connection(<u>id</u>, cTime, content, sensitive, appId, ruleId)
 
-Rule(<u>id</u>, ipaddr, ipowner, action)
+Rule(<u>id</u>, ipAddr, ipOwner, action)
 
 # SQL
 
@@ -22,8 +22,8 @@ CREATE TABLE Application (id INTEGER PRIMARY KEY AUTOINCREMENT,
 							description TEXT)
 
 CREATE TABLE Rule (id INTEGER PRIMARY KEY AUTOINCREMENT,
-							ipaddr TEXT,
-							ipowner TEXT,
+							ipAddr TEXT,
+							ipOwner TEXT,
 							action BIT)
 
 CREATE TABLE Connection (id INTEGER PRIMARY KEY AUTOINCREMENT,
