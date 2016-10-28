@@ -43,6 +43,6 @@ Rule.action == 1: Accept
 
 ## In Connection table:
 
-Connection.sensitive == 0: connection contains sensitive data
+Connection.sensitive == 1: connection contains sensitive data
 
-Connection.sensitive == 1: connection doesn't contain sensitive data
+Connection.sensitive == 0: connection doesn't contain sensitive data
