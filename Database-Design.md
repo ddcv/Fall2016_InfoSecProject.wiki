@@ -17,7 +17,7 @@ Rule(<u>id</u>, ipAdd, ipOwner, action)
 # SQL
 
 ```sql
-CREATE TABLE Application (id INTEGER PRIMARY KEY AUTOINCREMENT,
+CREATE TABLE Application (id INTEGER PRIMARY KEY,
 							name TEXT,
 							description TEXT)
 
