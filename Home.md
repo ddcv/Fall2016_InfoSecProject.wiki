@@ -6,3 +6,5 @@ This is the course project for the Information Security & Privacy Fall 2016
 
 [Database Design](Database-Design)
 
+[User Guide](User-Guide)
+
