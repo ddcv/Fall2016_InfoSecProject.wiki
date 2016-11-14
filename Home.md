@@ -12,7 +12,7 @@ This is the course project for the Information Security & Privacy Fall 2016
 
 List all the applications on the device. 
 
-![](doc/detailActivity1.png)
+![](/doc/detailActivity1.png)
 
 Click the application to see detail information.
 
