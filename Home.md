@@ -12,13 +12,19 @@ This is the course project for the Information Security & Privacy Fall 2016
 
 List all the applications on the device. 
 
-![](/doc/detailActivity1.png)
+![](https://github.com/ddcv/Fall2016_InfoSecProject/blob/master/doc/mainActivity1.png)
 
 Click the application to see detail information.
 
+![](https://github.com/ddcv/Fall2016_InfoSecProject/blob/master/doc/mainActivity4.png)
+
 Open the left drawer can turn on the VPN Service
 
+![](https://github.com/ddcv/Fall2016_InfoSecProject/blob/master/doc/mainActivity2.png)
+
 Click add button  on the top-right to create global deny rules.
+
+![](https://github.com/ddcv/Fall2016_InfoSecProject/blob/master/doc/mainActivity3.png)
 
 ## Detail Activity
 
