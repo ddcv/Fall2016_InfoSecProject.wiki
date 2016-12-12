@@ -57,20 +57,20 @@ app
         │  AndroidManifest.xml
         │  
         ├─cpp
-        │  │  test.c
+        │  │
         │  │  
-        │  └─network
-        │          dhcp.c
-        │          dns.c
-        │          icmp.c
-        │          ip.c
-        │          network.c
-        │          network.h
-        │          pcap.c
-        │          session.c
-        │          tcp.c
-        │          udp.c
-        │          util.c
+        │  └─network  - NDK Network Module C Code
+        │          dhcp.c - Deal with DHCP
+        │          dns.c - Deal with DNS
+        │          icmp.c - Deal with ICMP
+        │          ip.c - Deal with IP protocol
+        │          network.c - Main functions are here
+        │          network.h - header file
+        │          pcap.c - Deal with PCAP
+        │          session.c - session functions
+        │          tcp.c - Deal with TCP connection
+        │          udp.c - Deal with UDP connection
+        │          util.c - util functions
         │          
         └─java
            └─edu
