@@ -41,7 +41,7 @@ We value users' privacy. See our privacy policy [here](http://ec2-52-87-198-50.c
 app
  │  app.iml
  │  build.gradle
- │  CMakeLists.txt
+ │  CMakeLists.txt - Make file for NDK code
  │  
  └─src
      │
@@ -67,7 +67,7 @@ app
         │          network.c - Main functions are here
         │          network.h - header file
         │          pcap.c - Deal with PCAP
-        │          session.c - session functions
+        │          session.c - Session functions
         │          tcp.c - Deal with TCP connection
         │          udp.c - Deal with UDP connection
         │          util.c - util functions
@@ -77,7 +77,7 @@ app
                └─cmu
                    └─infosec
                        └─privacyfirewall
-                           │  Allowed.java
+                           │  Allowed.java - Used by JNI code
                            │  AnimListener.java
                            │  ApplicationDatabase.java - Application Database storing Application information 
                            │  ConnectionDatabase.java - Connection Database storing each connection
@@ -86,13 +86,13 @@ app
                            │  DatabaseInterface.java - Database interface providing database insert, update, delete, search function
                            │  DetailActivity.java - Application Detail Activity
                            │  DetailAddNewRuleListener.java - Event listener for adding new filter rule
-                           │  FireWallVPNService.java
-                           │  IPPacket.java
+                           │  FireWallVPNService.java - VPNService for firewall
+                           │  IPPacket.java - IP Packets class used in Java Code
                            │  MainActivity.java - Main Activity displaying all the allications
                            │  MainAddNewRuleListener.java - Event listener for adding new global filter rule
                            │  Monitor.java
                            │  NetUtils.java
-                           │  Packet.java
+                           │  Packet.java - Used by JNI code
                            │  RecyclerItemClickListener.java
                            │  ResourceRecord.java
                            │  RuleDatabase.java
