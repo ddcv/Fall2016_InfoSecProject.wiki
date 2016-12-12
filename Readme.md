@@ -29,6 +29,8 @@ Download and play with our app [here](https://play.google.com/store/apps/details
 
 ## Poster
 
+![](https://github.com/ddcv/Fall2016_InfoSecProject/raw/Notification/poster-final%400%2C5x.png)
+
 ## Privacy Policy
 We value users' privacy. See our privacy policy [here](http://ec2-52-87-198-50.compute-1.amazonaws.com/), or through the link in our [Google play page](https://play.google.com/store/apps/details?id=edu.cmu.infosec.privacyfirewall).
 
