@@ -30,7 +30,7 @@ How to run our app.
 
 Open the VPN through the vpn switch in Navigation Drawer. There may be a notification if you are the first time start the vpn. Click OK to start our firewall. 
 
-<img src="https://github.com/ddcv/Fall2016_InfoSecProject/blob/Notification/Howtostart.jpeg" alt="Drawing" width="20"/>
+<img src="https://github.com/ddcv/Fall2016_InfoSecProject/blob/Notification/Howtostart.jpeg" alt="Drawing" width="200"/>
 
 ## Poster
 
