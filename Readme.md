@@ -26,6 +26,9 @@ Download and play with our app [here](https://play.google.com/store/apps/details
 
 • Choose to allow or block connections based on the information revealed
 ## Usage
+How to run our app.
+
+Open the VPN through the vpn switch in Navigation Drawer. There may be a notification if you are the first time start the vpn. Click OK to start our firewall. 
 
 ## Poster
 
