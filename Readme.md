@@ -90,24 +90,24 @@ app
                            │  IPPacket.java - IP Packets class used in Java Code
                            │  MainActivity.java - Main Activity displaying all the allications
                            │  MainAddNewRuleListener.java - Event listener for adding new global filter rule
-                           │  Monitor.java
-                           │  NetUtils.java
+                           │  Monitor.java - Monitor all the IP packets
+                           │  NetUtils.java - Utility for finding which allpication sends which packet
                            │  Packet.java - Used by JNI code
-                           │  RecyclerItemClickListener.java
+                           │  RecyclerItemClickListener.java - Event listener for modify filter rule of each connection
                            │  ResourceRecord.java
-                           │  RuleDatabase.java
-                           │  TipViewController.java
+                           │  RuleDatabase.java - Rule database storing filter rule information
+                           │  TipViewController.java - Used for sending notification
                            │  traceIPAddr.java
-                           │  ViewContainer.java
+                           │  ViewContainer.java - Used for sending notification
                            │  
                            ├─adapter
-                           │      ApplicationAdapter.java
+                           │      ApplicationAdapter.java - Used for displaying all the application in main activity
                            │      
                            ├─entity
-                           │      AppInfo.java
-                           │      ConInfo.java
+                           │      AppInfo.java - application entity
+                           │      ConInfo.java - connection entity
                            │      
                            └─itemanimator
-                                   CustomItemAnimator.java
-                                   ReboundItemAnimator.java
+                                   CustomItemAnimator.java - Used for adding animation
+                                   ReboundItemAnimator.java - Used for adding animation
 ```
