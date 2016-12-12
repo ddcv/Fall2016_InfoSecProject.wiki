@@ -48,7 +48,7 @@ app
         │  AndroidManifest.xml
         │  
         ├─cpp
-        │  │ 
+        │  │  test.c
         │  │  
         │  └─network
         │          dhcp.c
@@ -70,17 +70,17 @@ app
                        └─privacyfirewall
                            │  Allowed.java
                            │  AnimListener.java
-                           │  ApplicationDatabase.java
-                           │  ConnectionDatabase.java
-                           │  ContextUtil.java
-                           │  DataBaseController.java
-                           │  DatabaseInterface.java
-                           │  DetailActivity.java
-                           │  DetailAddNewRuleListener.java
+                           │  ApplicationDatabase.java - Application Database storing Application information 
+                           │  ConnectionDatabase.java - Connection Database storing each connection
+                           │  ContextUtil.java - Utility for providing context
+                           │  DataBaseController.java - Database controller implementing Database Interface
+                           │  DatabaseInterface.java - Database interface providing database insert, update, delete, search function
+                           │  DetailActivity.java - Application Detail Activity
+                           │  DetailAddNewRuleListener.java - Event listener for adding new filter rule
                            │  FireWallVPNService.java
                            │  IPPacket.java
-                           │  MainActivity.java
-                           │  MainAddNewRuleListener.java
+                           │  MainActivity.java - Main Activity displaying all the allications
+                           │  MainAddNewRuleListener.java - Event listener for adding new global filter rule
                            │  Monitor.java
                            │  NetUtils.java
                            │  Packet.java
