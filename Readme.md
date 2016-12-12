@@ -7,14 +7,23 @@ Download and play with our app [here](https://play.google.com/store/apps/details
 
 ## Feature
 • Reveal Data Recipient, Traces recipient countries ad organizations of leaving data
+
 • No Root Requirement, Use VPN Service to relay the IP Packets
+
 • Detect Sensitive Info, Screens the content of leaving IP Packets for sensitive data
+
 • Filter IP Address, Blocks suspicious connections in real time
+
 • Displays the number of permissions requested by each application
+
 • Presents the number of connections of each application
+
 • Warns you the potential sensitive info leaks
+
 • Views Connection Details: To Whom, Where, and What Data gets sent
+
 • Pro-actively set filters to block untrusted IP recipients
+
 • Choose to allow or block connections based on the information revealed
 ## Demo
 
