@@ -25,8 +25,6 @@ Download and play with our app [here](https://play.google.com/store/apps/details
 • Pro-actively set filters to block untrusted IP recipients
 
 • Choose to allow or block connections based on the information revealed
-## Demo
-
 ## Usage
 
 ## Poster
