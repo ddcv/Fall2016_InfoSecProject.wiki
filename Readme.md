@@ -94,7 +94,7 @@ app
                            │  NetUtils.java - Utility for finding which allpication sends which packet
                            │  Packet.java - Used by JNI code
                            │  RecyclerItemClickListener.java - Event listener for modify filter rule of each connection
-                           │  ResourceRecord.java
+                           │  ResourceRecord.java - Resource Record
                            │  RuleDatabase.java - Rule database storing filter rule information
                            │  TipViewController.java - Used for sending notification
                            │  traceIPAddr.java - Used for tracing organization and country of each destination IP
