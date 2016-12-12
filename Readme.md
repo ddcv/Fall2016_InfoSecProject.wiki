@@ -78,7 +78,7 @@ app
                    └─infosec
                        └─privacyfirewall
                            │  Allowed.java - Used by JNI code
-                           │  AnimListener.java
+                           │  AnimListener.java - Used for adding animation
                            │  ApplicationDatabase.java - Application Database storing Application information 
                            │  ConnectionDatabase.java - Connection Database storing each connection
                            │  ContextUtil.java - Utility for providing context
@@ -97,7 +97,7 @@ app
                            │  ResourceRecord.java
                            │  RuleDatabase.java - Rule database storing filter rule information
                            │  TipViewController.java - Used for sending notification
-                           │  traceIPAddr.java
+                           │  traceIPAddr.java - Used for tracing organization and country of each destination IP
                            │  ViewContainer.java - Used for sending notification
                            │  
                            ├─adapter
